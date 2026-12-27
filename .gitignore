@@ -1,0 +1,6 @@
+# 本地资料目录，不纳入版本库
+JD_RESUME/
+学习资料/
+
+# 调研中间产物（图表、摘录等，不入库）
+REASEARCH_PORTFOLIO/researchs/中间产物/
